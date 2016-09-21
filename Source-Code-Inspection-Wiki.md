@@ -20,7 +20,7 @@ Descrição
 
 <h2>1.2	Diagrama dos Casos de Uso</h2>
 
- ![Diagrama de caso de uso](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeCasoDeUso.png)
+![Diagrama de caso de uso](Source-Code-Inspection/ImagensWikiES2/DiagramaDeCasoDeUso.png)
 
 
 <h2>1.3	Especificação dos Casos de Uso</h2>
