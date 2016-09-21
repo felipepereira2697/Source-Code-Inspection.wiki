@@ -195,19 +195,19 @@ Ações do Ator	Ações do Sistema
 
 <h4>2.2	Diagrama de Classes de interação</h4>
 
-![Diagrama de Interação](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaInteracao.png)
+![Diagrama de interação](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaInteracao.png)
  
 <h4>2.3	Diagrama de Seqüência – Inserir dinheiro</h4>
 
- ![Diagrama de sequência inserir dinheiro](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeSequenciaInserirDinheiro.png)
+ ![Diagrama caso de uso](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeSequenciaInserirDinheiro.png)
 
 <h4>2.4	Diagrama de Seqüência – Solicitar bilhete</h4>
 
- ![Diagrama de sequência solicitar bilhete](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeSequenciaSolicitarBilhete.png)
+![Diagrama caso de uso](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeSequenciaSolicitarBilhete.png)
 
 <h4>2.5	Diagrama de Seqüência – Solicitar troco</h4>
 
-(https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeSequenciaSolicitarTroco.png)
+![Diagrama caso de uso](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeSequenciaSolicitarTroco.png)
 
 <p><b>É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.</b></p>
 
