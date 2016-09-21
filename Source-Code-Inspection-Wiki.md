@@ -180,7 +180,7 @@ Ações do Ator	Ações do Sistema
 </table>
 
 <h2>1.4	Protótipos</h2>
-
+![Protótipo](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/prototipo.png)
 <h4>1.4.1	Tela principal</h4>
 
  
@@ -189,9 +189,9 @@ Ações do Ator	Ações do Sistema
 <h2>2	Projeto Orientado a Objetos<h2>
 
 <h4>2.1	Diagrama de Classes Principal</h4>
+![Diagrama de classes principal](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeClassesPrincipal.png)
 
- ![Diagrama de classe principal](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeClassesPrincipal.png)
-
+ 
 
 <h4>2.2	Diagrama de Classes de interação</h4>
 
