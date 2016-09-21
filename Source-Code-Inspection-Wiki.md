@@ -189,8 +189,8 @@ Ações do Ator	Ações do Sistema
 <h2>2	Projeto Orientado a Objetos<h2>
 
 <h4>2.1	Diagrama de Classes Principal</h4>
-![Diagrama de classes principal](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeClassesPrincipal.png)
 
+![Diagrama de classe principal](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeClassesPrincipal.png)
  
 
 <h4>2.2	Diagrama de Classes de interação</h4>
