@@ -1,5 +1,5 @@
 
-![diagrama de class](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeClassesPrincipal.png)
+![Diagrama de interação](https://github.com/lufe123/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaInteracao.png)
 <h2> 1	Engenharia de Requisitos</h2>
 
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
@@ -191,12 +191,12 @@ Ações do Ator	Ações do Sistema
 
 <h4>2.1	Diagrama de Classes Principal</h4>
 
-![Diagrama](https://github.com/Lucca2510/Source-Code-Inspection/blob/master/ImagensWiki/DiagramaDeClassesPrincipal.png)
+![diagrama de classes](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeClassesPrincipal.png)
  
 
 <h4>2.2	Diagrama de Classes de interação</h4>
 
-![Diagrama de interação](https://github.com/lufe123/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaInteracao.png)
+
  
 <h4>2.3	Diagrama de Seqüência – Inserir dinheiro</h4>
 
