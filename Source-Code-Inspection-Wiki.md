@@ -1,4 +1,4 @@
-![Diagrama Teste](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeCasoDeUso.png)
+
 <h2> 1	Engenharia de Requisitos</h2>
 
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
@@ -21,8 +21,7 @@ Descrição
 
 <h2>1.2	Diagrama dos Casos de Uso</h2>
 
-![Diagrama de caso de uso](Source-Code-Inspection/ImagensWikiES2/DiagramaDeCasoDeUso.png)
-
+![Diagrama caso de uso](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeCasoDeUso.png)
 
 <h2>1.3	Especificação dos Casos de Uso</h2>
 
