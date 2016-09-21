@@ -207,7 +207,7 @@ Ações do Ator	Ações do Sistema
 
 <h4>2.5	Diagrama de Seqüência – Solicitar troco</h4>
 
- ![Diagrama de sequência solicitar troco](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeSequenciaSolicitarTroco.png)
+(https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaDeSequenciaSolicitarTroco.png)
 
 <p><b>É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.</b></p>
 
