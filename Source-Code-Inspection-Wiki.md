@@ -195,7 +195,7 @@ Ações do Ator	Ações do Sistema
 
 <h4>2.2	Diagrama de Classes de interação</h4>
 
-![Diagrama de interação](https://github.com/felipepereira2697/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaInteracao.png)
+![Diagrama de interação](https://github.com/lufe123/Source-Code-Inspection/blob/master/ImagensWikiES2/DiagramaInteracao.png)
  
 <h4>2.3	Diagrama de Seqüência – Inserir dinheiro</h4>
 
